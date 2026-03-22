@@ -6,6 +6,8 @@ const btn = document.getElementById('transform-btn');
 // 2. Обробка натискання
 btn.addEventListener('click', function() {
     
+    //shape change
+    
     // 3. Перемикаємо клас "circle"
     shape.classList.toggle('circle');
     
